@@ -2,8 +2,8 @@
 sudo apt update && sudo apt install python3 python3-pip dos2unix
 ## Установка скрипта на сервер ##
 1) git clone https://github.com/LostWayfarerC/zabbix-to-pachca-script && cd zabbix-to-pachca-script
-2) cp zabbix-to-pachka.py /usr/lib/zabbix/alertscripts/ && /usr/lib/zabbix/alertscripts/
-3) sudo dos2unix /usr/lib/zabbix/alertscripts/zabbix_to_pachca.py
+2) cp zabbix-to-pachka.py /usr/lib/zabbix/alertscripts/ && cd /usr/lib/zabbix/alertscripts/
+3) sudo dos2unix /usr/lib/zabbix/alertscripts/zabbix_to_pachka.py
 4) sudo chmod +x zabbix-to-pachka.py
 5) sudo mkdir /var/lib/zabbix/pachca_cache && sudo touch /var/lib/zabbix/pachca_cache/message_ids.json
 6) sudo chown -R zabbix:zabbix /var/lib/zabbix/pachca_cache/
